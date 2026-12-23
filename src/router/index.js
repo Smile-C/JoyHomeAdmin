@@ -10,6 +10,12 @@ const router = createRouter({
       component: HomeView,
     },
     {
+      path: '/register',
+      name: 'register',
+      component: () => import('../views/auth/RegisterView.vue'),
+      meta: { title: '注册' },
+    },
+    {
       path: '/about',
       name: 'about',
       // route level code-splitting
